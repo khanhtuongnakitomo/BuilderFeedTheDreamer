@@ -1,0 +1,5 @@
+# Runtime for the public-100 kit on Python 3.12
+harbor==0.27.0
+litellm==1.115.0
+openai==3.76.1
+httpx==0.29.0

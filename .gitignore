@@ -1,0 +1,27 @@
+# VNPT team credentials
+api-keys*.json
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Organizer materials and local experiments
+*.zip
+*.pdf
+/kit/*
+!/kit/team/
+/benchmark-results/
+/jobs/
+*.log
+
+# Local Python environments and generated run data
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+.DS_Store
