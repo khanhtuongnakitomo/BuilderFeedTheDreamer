@@ -1,0 +1,13 @@
+[project]
+name = "sparry"
+version = "0.1.0"
+description = "Sparry: full-duplex AI oral examiner, prototype v0"
+requires-python = ">=3.12"
+dependencies = ["fastapi", "uvicorn[standard]", "websockets", "httpx", "numpy"]
+
+[dependency-groups]
+dev = ["pytest", "assemblyai", "openai"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

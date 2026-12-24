@@ -2,6 +2,8 @@
 
 Harness cho Track 2 (Builder) của VNPT AI Hackathon 2026. Bản `1.0.0` dùng V Pro mặc định. Lệnh `v1` chạy **một bài mẫu D4** và trả điểm từ bộ chấm trên máy. Mỗi lần chạy V1 sẽ dùng token của đội.
 
+> **Track Dreamer:** thư mục [`sparry/`](sparry/README.md) chứa prototype Sparry, đặt tạm ở repo này. Sparry chạy độc lập, có thư viện và lệnh riêng, không dùng chung gì với harness Track 2 bên dưới.
+
 ## Cài lần đầu
 
 Chuẩn bị [uv](https://docs.astral.sh/uv/getting-started/installation/), Docker chạy Linux containers, Docker Compose và Buildx. Theo starter kit, máy cần ít nhất 8 GB RAM, khoảng 30 GB đĩa trống và kết nối đến gateway VNPT. Lần đầu cần mạng để cài Python 3.12, thư viện và tải các Docker image còn thiếu.
