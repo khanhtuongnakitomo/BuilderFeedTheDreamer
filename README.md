@@ -2,7 +2,7 @@
 
 Harness cho Track 2 (Builder) của VNPT AI Hackathon 2026. Bản `1.0.0` dùng V Pro mặc định. Lệnh `v1` chạy **một bài mẫu D4** và trả điểm từ bộ chấm trên máy. Mỗi lần chạy V1 sẽ dùng token của đội.
 
-> **Track Dreamer:** thư mục [`sparry/`](sparry/README.md) chứa prototype Sparry, đặt tạm ở repo này. Hồ sơ đề xuất và slide nằm trong [`sparry/proposal/`](sparry/proposal/README.md), còn ghi chú bàn giao để làm tiếp trên máy khác nằm trong [`sparry/HANDOFF.md`](sparry/HANDOFF.md). Sparry chạy độc lập, có thư viện và lệnh riêng, không dùng chung gì với harness Track 2 bên dưới.
+Repo này chỉ dành cho Track 2. Sparry (Track 1, The Dreamer) đã tách sang repo riêng [BennedictQuanTon/Sparry](https://github.com/BennedictQuanTon/Sparry), cần được cấp quyền để xem. Thư mục `sparry/` cũ chỉ còn trong lịch sử Git, tại commit `c3e050e`.
 
 ## Cài lần đầu
 
